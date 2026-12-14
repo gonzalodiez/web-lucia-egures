@@ -204,6 +204,9 @@ em{font-style:italic;color:var(--terra)}
 /* footer */
 .footer{text-align:center;padding:4rem 1.25rem 2rem;color:var(--muted);display:grid;gap:.6rem;justify-items:center;background:var(--sand)}
 .footer .small{font-size:.8rem}
+.footer .credit{font-size:.72rem;opacity:.75}
+.footer .credit a{text-decoration:underline;text-underline-offset:2px}
+.footer .credit a:hover{color:var(--terra)}
 
 /* modal */
 .modal{position:fixed;inset:0;z-index:90;display:grid;place-items:center;padding:1.25rem;background:rgba(43,38,34,.55);backdrop-filter:blur(8px);opacity:0;pointer-events:none;transition:.4s}
